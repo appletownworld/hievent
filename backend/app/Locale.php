@@ -20,6 +20,7 @@ enum Locale: string
 
     case ZH_HK = 'zh-hk';
     case VI = 'vi';
+    case RU = 'ru';
 
     public static function getSupportedLocales(): array
     {

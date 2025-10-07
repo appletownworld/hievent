@@ -16,12 +16,12 @@ msgstr ""
 #: src/components/layouts/Event/index.tsx:177
 #: src/components/layouts/OrganizerLayout/index.tsx:197
 msgid "- Click to Publish"
-msgstr ""
+msgstr "- Нажмите для публикации"
 
 #: src/components/layouts/Event/index.tsx:179
 #: src/components/layouts/OrganizerLayout/index.tsx:199
 msgid "- Click to Unpublish"
-msgstr ""
+msgstr "- Нажмите для снятия с публикации"
 
 #: src/components/layouts/Event/index.tsx:143
 #~ msgid "..."
@@ -29,7 +29,7 @@ msgstr ""
 
 #: src/components/common/NoResultsSplash/index.tsx:14
 msgid "'There\\'s nothing to show yet'"
-msgstr ""
+msgstr "Пока нечего показать"
 
 #: src/components/common/QuestionsTable/index.tsx:267
 #~ msgid "{0, plural, one {# hidden question} other {# hidden questions}}"
@@ -46,11 +46,11 @@ msgstr ""
 
 #: src/components/layouts/CheckIn/index.tsx:82
 msgid "{0} <0>checked in</0> successfully"
-msgstr ""
+msgstr "{0} <0>зарегистрирован</0> успешно"
 
 #: src/components/layouts/CheckIn/index.tsx:106
 msgid "{0} <0>checked out</0> successfully"
-msgstr ""
+msgstr "{0} <0>выписан</0> успешно"
 
 #: src/components/routes/event/Webhooks/index.tsx:24
 msgid "{0} Active Webhooks"
